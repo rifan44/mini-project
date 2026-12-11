@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Personal Inventory",
+    "slug": "personal-inventory",
+    "scheme": "personalinventory",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Personal Inventory memerlukan akses galeri untuk menyimpan foto barang.",
+          "cameraPermission": "Personal Inventory memerlukan kamera untuk memotret barang.",
+          "microphonePermission": false
+        }
+      ],
+      "expo-secure-store",
+      "expo-notifications"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
